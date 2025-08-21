@@ -1,0 +1,61 @@
+<div class="w-full flex-col mt-4">
+  <h1 class="-mb-4 text-2xl text-orange">Gallery</h1>
+  <div class="slideshow-container">
+    <!-- Slides -->
+    <div class="slide active">
+      <img
+        src="assets/images/accre.jpg"
+        alt="Professor"
+        class="w-full h-full object-cover"
+      />
+      <div class="slide-content">
+        <h1
+          class="text-white drop-shadow-lg shadow-black text-7xl font-bold mb-4 font-sifonn bg-blue-500/30 backdrop-blur-md px-4 py-2 rounded-xl"
+        >
+          Professor
+        </h1>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img
+        src="assets/images/programmer.jpg"
+        alt=" MIS TEAM"
+        class="w-full h-full object-cover"
+      />
+      <div class="slide-content">
+        <h1
+          class="text-white drop-shadow-lg shadow-black text-7xl font-bold mb-4 font-sifonn bg-black/30 backdrop-blur-md px-4 py-2 rounded-xl"
+        >
+          Programmer
+        </h1>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img
+        src="assets/images/art.jpg"
+        alt="artist"
+        class="w-full h-full object-cover"
+      />
+      <div class="slide-content">
+        <h1
+          class="text-white drop-shadow-lg shadow-black text-7xl font-bold mb-4 font-sifonn bg-red-500/30 backdrop-blur-md px-4 py-2 rounded-xl"
+        >
+          Graphic Designer
+        </h1>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+    <a class="next" onclick="changeSlide(1)">&#10095;</a>
+
+    <!-- Dots -->
+    <div class="dots-container">
+      <span class="dot active" onclick="currentSlide(0)"></span>
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+  </div>
+</div>

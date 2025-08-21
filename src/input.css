@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+.tooltip {
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  /* --main-color: #ebe9e1; */
+  --color-main-color: #f2eadf;
+
+  --color-orange: #402916;
+
+  --color-text-main: #bf9278;
+  /* ... */
+
+  --font-mech: "mechanoid", sans-serif;
+  --font-driod: "LT Binary Neue", sans-serif;
+  --font-sifonn: Sifonn Pro;
+  --font-main: "Cascadia Mono", sans-serif;
+  --font-anta: "Anta", sans-serif;
+
+  --breakpoint-lg: 75rem;
+}
